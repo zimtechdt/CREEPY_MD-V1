@@ -4,7 +4,7 @@
 //-------[import]------//
 const fs = require('fs')
 const chalk = require('chalk')
-
+CREEPY-CwIFWKyI#qTT4HXMpAYBuzEwexiJlE4LU4_KzggjtSGtDIpjgdKM-ZIMTECH 
 
 
 
@@ -16,7 +16,7 @@ global.SESSION_ID = process.env.SESSION_ID || "SESSION_ID_HERE" // session id
 
 global.ownernomer = process.env.OWNER_NUMBER || "255697608274"
 
-global.ownername = process.env.OWNER_NAME || "𝐷𝛥𝛮𝛮𝑌"
+global.ownername = process.env.OWNER_NAME || "ZIMTECH"
 
 
 global.ownernumber = process.env.OWNER_NUMBER2 || '255697608274'  
